@@ -12,8 +12,8 @@ const variants: Record<Variant, string> = {
   ghost: "text-fg border border-transparent hover:bg-fg/5",
 };
 
-function isExternal(href: string) {
-  return /^(https?:|mailto:|tel:)/i.test(href);
+function isExternal(href: string | undefined): href is string {
+  return !!href && /^(https?:|mailto:|tel:)/i.test(href);
 }
 
 type BaseProps = {
@@ -39,7 +39,8 @@ export function LinkButton(props: LinkButtonProps) {
     );
   }
 
-  const { href, download } = props;
+  const href = props.href ?? "";
+  const download = props.download;
 
   if (isExternal(href) || download) {
     return (
