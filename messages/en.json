@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Abdel Hafiz Al Iaali — Senior Software Developer",
-    "description": "Portfolio of Abdel Hafiz Al Iaali, a Senior Software Developer based in Tripoli, crafting modern web and mobile experiences with React, Next.js and React Native."
+    "description": "Portfolio of Abdel Hafiz Al Iaali, a Senior Software Developer based in Tripoli, crafting modern web, mobile and AI-driven experiences with React, Next.js, React Native and LLM-powered interfaces."
   },
   "nav": {
     "about": "About",
@@ -13,20 +13,20 @@
     "close": "Close"
   },
   "hero": {
-    "eyebrow": "Senior Software Developer",
-    "tagline": "I build fast, elegant interfaces for the web and mobile.",
-    "intro": "Eight years turning complex product requirements into clean, scalable React, Next.js and React Native applications — currently leading AI-driven frontend work at Hotelmap.",
+    "eyebrow": "Senior Software Developer · AI-driven Frontend",
+    "tagline": "I build fast, elegant, AI-powered interfaces for the web and mobile.",
+    "intro": "Eight years turning complex product requirements into clean, scalable React, Next.js and React Native applications — currently leading AI-driven frontend architecture at Hotelmap, where I ship streaming, LLM-generated UIs at scale.",
     "downloadCv": "Download CV",
     "contactMe": "Get in touch",
     "basedIn": "Based in Tripoli, Lebanon"
   },
   "about": {
     "eyebrow": "About",
-    "title": "Senior engineer leading the full product development.",
+    "title": "Senior engineer shipping AI-driven products end-to-end.",
     "paragraphs": [
-      "I'm Abdel Hafiz — a senior Software developer with over eight years of experience building production web and mobile apps. I specialise in React, Next.js and React Native, and I enjoy the parts of the job where design, performance and developer experience meet.",
-      "Most recently I've been leading Software architecture on AI-driven products: dynamically rendered UIs, streaming responses, and interfaces that feel instant at scale.",
-      "I've worked end-to-end — from RESTful APIs and data models to pixel-level UI polish — and I collaborate closely with designers, backend engineers and product teams inside Agile cycles."
+      "I'm Abdel Hafiz — a senior software developer with over eight years of experience building production web and mobile apps. I specialise in React, Next.js and React Native, and I enjoy the parts of the job where design, performance and developer experience meet.",
+      "For the past few years I've been leading frontend architecture on AI-driven products: streaming LLM responses, JSON-described UIs that assemble themselves at runtime, and prompt-aware components that turn model output into safe, type-checked React trees.",
+      "I work end-to-end — from RESTful APIs, MySQL and MongoDB data models to pixel-level UI polish — and I lean heavily on AI tooling like Cursor in my daily workflow to ship faster without sacrificing quality. I collaborate closely with designers, backend engineers, AI and product teams inside Agile cycles."
     ]
   },
   "experience": {
@@ -41,7 +41,6 @@
   "projects": {
     "eyebrow": "Work",
     "title": "Projects",
-    "description": "A mix of web and mobile apps. Screenshots below are placeholders — replace them with your own.",
     "apps": "Mobile apps",
     "websites": "Websites",
     "visit": "Visit",

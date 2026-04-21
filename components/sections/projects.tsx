@@ -162,7 +162,7 @@ export function Projects({
       id="projects"
       eyebrow={messages.projects.eyebrow}
       title={messages.projects.title}
-      description={messages.projects.description}
+      // description={messages.projects.description}
     >
       <div className="space-y-16">
         <Reveal>

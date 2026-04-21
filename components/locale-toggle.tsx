@@ -40,7 +40,7 @@ export function LocaleToggle({
       type="button"
       onClick={onToggle}
       aria-label={label}
-      className="group inline-flex h-9 items-center gap-1.5 rounded-full border border-border bg-bg-elevated px-3 text-xs font-medium text-fg transition-all duration-300 hover:-translate-y-0.5 hover:border-fg/40 hover:shadow-md hover:shadow-black/10"
+      className="group inline-flex h-9 cursor-pointer items-center gap-1.5 rounded-full border border-border bg-bg-elevated px-3 text-xs font-medium text-fg transition-all duration-300 hover:-translate-y-0.5 hover:border-fg/40 hover:shadow-md hover:shadow-black/10"
     >
       <Icon
         name="globe"

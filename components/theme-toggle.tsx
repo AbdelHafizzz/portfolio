@@ -57,7 +57,7 @@ export function ThemeToggle({ label }: { label: string }) {
       type="button"
       onClick={toggle}
       aria-label={label}
-      className="group inline-flex h-9 w-9 items-center justify-center rounded-full border border-border bg-bg-elevated text-fg transition-all duration-300 hover:-translate-y-0.5 hover:border-fg/40 hover:shadow-md hover:shadow-black/10"
+      className="group inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-border bg-bg-elevated text-fg transition-all duration-300 hover:-translate-y-0.5 hover:border-fg/40 hover:shadow-md hover:shadow-black/10"
     >
       <Icon
         name={theme === "dark" ? "sun" : "moon"}

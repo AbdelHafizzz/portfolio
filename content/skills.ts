@@ -10,19 +10,36 @@ export type SkillGroup = {
 export const skills: SkillGroup[] = [
   {
     title: { en: "Languages", ar: "لغات البرمجة" },
-    items: ["TypeScript", "JavaScript"],
+    items: ["TypeScript", "JavaScript", "PHP"],
   },
   {
     title: { en: "Frameworks & Libraries", ar: "أطر العمل والمكتبات" },
-    items: ["React.js", "Next.js", "React Native"],
+    items: ["React.js", "Next.js", "React Native", "Angular"],
   },
   {
     title: { en: "Technologies", ar: "التقنيات" },
-    items: ["RESTful APIs", "JSON", "Node.js", "Express", "MongoDB"],
+    items: [
+      "RESTful APIs",
+      "JSON",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "MySQL",
+    ],
+  },
+  {
+    title: { en: "AI Engineering", ar: "هندسة الذكاء الاصطناعي" },
+    items: [
+      "LLM Integration",
+      "Prompt Engineering",
+      "Streaming Responses",
+      "JSON-rendered UIs",
+      "AI-assisted Development",
+    ],
   },
   {
     title: { en: "Tools & Platforms", ar: "الأدوات والمنصّات" },
-    items: ["Git", "Version Control", "Agile"],
+    items: ["Git", "Cursor", "Version Control", "Agile"],
   },
   {
     title: { en: "Practices", ar: "الممارسات" },
